@@ -1,6 +1,8 @@
 
 ![thumbnail](https://user-images.githubusercontent.com/118138273/206615962-29e46862-a60d-43b8-a967-ea7caede44eb.png)
 
+<img width="2880" height="2160" alt="labyrinth" src="https://github.com/user-attachments/assets/da35fdea-9e16-4512-94e9-894c59456e7a" />
+
 # Gameplay
 [![CMU 15-112 Term Project: Labyrinth](https://i.imgur.com/XcKfYSw.png))](https://www.youtube.com/watch?v=BQ9mzY54iyI "CMU 15-112 Term Project: Labyrinth")
 
