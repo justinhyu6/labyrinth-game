@@ -3,8 +3,6 @@
 
 <img width="2880" height="2160" alt="labyrinth" src="https://github.com/user-attachments/assets/da35fdea-9e16-4512-94e9-894c59456e7a" />
 
-# Gameplay
-[![CMU 15-112 Term Project: Labyrinth](https://i.imgur.com/XcKfYSw.png))](https://www.youtube.com/watch?v=BQ9mzY54iyI "CMU 15-112 Term Project: Labyrinth")
 
 ## Labyrinth
 This is a game made for my 15-112 CMU term project, based on the rules of the board game Labyrinth. In this game, you are a Wizard, and you are trying to find all of your magical objects in a constantly changing maze. 
